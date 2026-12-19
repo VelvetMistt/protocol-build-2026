@@ -1,0 +1,22 @@
+.mic-help {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px solid #6f5622;
+  border-radius: 8px;
+  background: #302813;
+  color: #f3d48b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mic-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.live-analysis-note {
+  margin: -4px 0 14px;
+  color: #91a79f;
+  font-size: 10px;
+  line-height: 1.5;
+}
