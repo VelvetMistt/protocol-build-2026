@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: scamshield-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: scamshield-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: SCAMSHIELD_SECRET
+        generateValue: true
+      - key: SQLITE_PATH
+        value: /var/data/scamshield.db
+      - key: FRONTEND_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
