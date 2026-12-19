@@ -205,3 +205,5 @@ Use `demo@scamshield.local` with `Demo@12345` for authentication verification.
 ## Privacy and limitations
 
 No real payment information or real call recordings are required. Raw microphone audio is not uploaded. Notifications are simulations only and do not send SMS or WhatsApp messages. Scores are heuristic warning indicators, not proof of fraud.
+
+# protocol-build-2026
